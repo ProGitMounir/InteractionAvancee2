@@ -137,3 +137,12 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Java / Maven build output
+target/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
